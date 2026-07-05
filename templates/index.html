@@ -1,0 +1,23 @@
+<html>
+
+<head>
+    <title>Salary prediction </title>
+</head>
+
+<body>
+
+    <form action="{{ url_for('predict') }}" method="post">
+        <label for="experience">Experience(year):</label>
+        <input type="text" id="experience" name="experience">
+        <button type="submit">Predict</button>
+    </form>
+    {%if prediction%}
+    <p> prediction : {{ prediction}}</p>
+    {%endif%}
+</body>
+
+
+
+
+
+</html>
